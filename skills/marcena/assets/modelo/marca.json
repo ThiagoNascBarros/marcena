@@ -1,0 +1,11 @@
+{
+ "nome": "Marcena",
+ "slogan": "Sua marca, em cena.",
+ "site": "marcena.exemplo",
+ "arroba": "@marcena",
+ "largura": 1080,
+ "altura": 1920,
+ "logo": {"vb": [100, 100], "d": "M0 0H100V100H70V46L50 72L30 46V100H0Z", "dentro": [15, 60]},
+ "cores": {"noite": "#0d110a", "fundo": "#1a2414", "marca": "#2c6a38", "vivo": "#b4ef45", "claro": "#cdeb9a", "papel": "#f4f7ee", "tinta": "#141a10", "cinza": "#5e6b55", "alerta": "#ff5a3c"},
+ "fontes": {"Titulo": "fontes/Titulo.woff2", "Forte": "fontes/Forte.woff2", "Texto": "fontes/Texto.woff2", "Mono": "fontes/Mono.woff2"}
+}

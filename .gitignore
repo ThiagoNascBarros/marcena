@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.wav
+*.mp4
+.DS_Store
+marca_ref/

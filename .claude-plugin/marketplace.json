@@ -1,0 +1,6 @@
+{
+  "name": "marcena",
+  "owner": {"name": "Thiago do Nascimento Barros"},
+  "description": "Marcena: filmes de motion design para marcas, feitos com o Claude.",
+  "plugins": [{"name": "marcena", "source": "./", "description": "Filmes de motion design originais para marcas, a partir do site da empresa."}]
+}

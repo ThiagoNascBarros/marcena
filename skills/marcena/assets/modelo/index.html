@@ -1,0 +1,7 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#888}</style><canvas id=c></canvas>
+<script src=projeto.js></script><script>c.width=MARCA.largura||1080;c.height=MARCA.altura||1920</script>
+<script src=lib/three.min.js></script><script src=lib/SVGLoader.js></script><script src=nucleo.js></script><script src=tres.js></script><script src=cenas.js></script>
+<script>
+window.pronto=(async()=>{for(const[n,f]of Object.entries(MARCA.fontes)){const k=new FontFace(n,`url(${f})`);await k.load();document.fonts.add(k)}await prepara();return true})();
+window.shot=(t,q=.92)=>{monta(t,CENAS);return cv.toDataURL('image/jpeg',q)}
+</script>

@@ -1,0 +1,8 @@
+{
+  "name": "marcena",
+  "version": "0.1.0",
+  "description": "Filmes de motion design originais para marcas: conceito, roteiro, narração, animação 2D e 3D, trilha e render, a partir do site da empresa.",
+  "author": {"name": "Thiago do Nascimento Barros"},
+  "license": "UNLICENSED",
+  "keywords": ["motion design", "video", "marca", "reels", "narração", "three.js"]
+}
